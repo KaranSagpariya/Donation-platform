@@ -1,0 +1,24 @@
+.root { 
+  composes: elev-card from "../../theme.css";
+  padding: 20px 24px;
+}
+.label { 
+  font-size: 13px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+.value { 
+  font-size: 2rem;
+  font-weight: 700;
+  margin-top: 8px;
+  color: var(--text);
+  letter-spacing: -0.02em;
+}
+.hint { 
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin-top: 6px;
+}
+

@@ -1,0 +1,76 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 60px;
+  align-items: center;
+  padding: 80px 0 100px;
+}
+
+.left {
+  max-width: 620px;
+}
+
+.right { 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+}
+
+.badge { 
+  composes: pill from "../theme.css";
+  margin-bottom: 24px;
+}
+
+.title { 
+  composes: title-xxl from "../theme.css";
+  margin-bottom: 20px;
+}
+
+.titleAccent { 
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.subtitle { 
+  composes: subtitle from "../theme.css";
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 55ch;
+}
+
+.cta { 
+  display: flex; 
+  gap: 12px; 
+  margin-top: 32px;
+}
+
+.art {
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 1/1;
+  background: linear-gradient(135deg, var(--primary-light) 0%, rgba(139,92,246,0.15) 100%);
+  border-radius: 24px;
+  border: 1px solid var(--card-border);
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.chip { 
+  position: absolute; 
+  inset: 0; 
+  opacity: 0.9;
+}
+
+.grid { 
+  position: absolute; 
+  inset: 0; 
+  background-image: 
+    linear-gradient(var(--card-border) 1px, transparent 1px), 
+    linear-gradient(90deg, var(--card-border) 1px, transparent 1px); 
+  background-size: 32px 32px; 
+  mask-image: radial-gradient(circle at center, black 40%, transparent 75%);
+}
+

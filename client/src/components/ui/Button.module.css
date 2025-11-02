@@ -1,0 +1,11 @@
+.root {
+  composes: btn-base from "../../theme.css";
+}
+.primary { composes: btn-primary from "../../theme.css"; }
+.secondary { composes: btn-secondary from "../../theme.css"; }
+.ghost { background: transparent; color: var(--text); border: none; }
+.ghost:hover:not(:disabled) { background: var(--bg-secondary); }
+.full { width: 100%; }
+.sm { padding: 6px 14px; font-size: 13px; }
+.lg { padding: 12px 28px; font-size: 16px; font-weight: 600; }
+
